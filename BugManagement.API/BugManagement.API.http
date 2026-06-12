@@ -1,0 +1,6 @@
+@BugManagement.API_HostAddress = http://localhost:5189
+
+GET {{BugManagement.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
